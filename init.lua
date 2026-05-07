@@ -1020,3 +1020,4 @@ require('lazy').setup({
 -- my custom
 require 'custom.options'
 require 'custom.keymaps'
+require('custom.my_templates')
