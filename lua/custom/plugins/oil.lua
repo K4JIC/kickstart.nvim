@@ -1,6 +1,10 @@
 return {
   'stevearc/oil.nvim',
   dependencies = { 'nvim-tree/nvim-web-devicons' },
+
+  -- change default filer
+  lazy = false,
+
   opts = {
     default_file_explorer = true,
     keymaps = {
